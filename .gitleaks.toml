@@ -1,0 +1,5 @@
+[allowlist]
+  description = "Allowlist for false positives in compiled frontend bundles"
+  paths = [
+    '''store-order-workbench-app/frontend/dist/.*\.js$''',
+  ]

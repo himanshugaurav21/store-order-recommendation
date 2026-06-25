@@ -1,0 +1,20 @@
+command:
+  - "python"
+  - "-m"
+  - "uvicorn"
+  - "app:app"
+  - "--host"
+  - "0.0.0.0"
+  - "--port"
+  - "8000"
+env:
+  - name: SERVING_ENDPOINT
+    value: "databricks-claude-sonnet-4-5"
+  - name: SOR_CATALOG
+    value: "store_order_rec"
+  - name: DATABRICKS_WAREHOUSE_ID
+    value: "cf341c6459383439"
+  - name: VS_INDEX_NAME
+    value: "store_order_rec.gold.tribal_knowledge_vs_index"
+  - name: GENIE_SPACE_ID
+    value: ""

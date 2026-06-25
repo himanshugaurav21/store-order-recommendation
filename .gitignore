@@ -1,0 +1,18 @@
+# Secrets / local config
+config.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node — source deps and the raw build output are ignored. The prebuilt frontend
+# ships as frontend/dist.tgz (committed) so the app deploys with no npm step; the
+# deployer extracts it. Refresh with: npm install && npm run build && tar -czf dist.tgz dist
+node_modules/
+store-order-workbench-app/frontend/dist/
+
+# Databricks / OS
+.databricks/
+.DS_Store
+/tmp/
