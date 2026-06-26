@@ -5,8 +5,7 @@ A modular Databricks build for retail store ordering that separates **analytics
 distinct experiences — so store teams trust the numbers, approve without friction,
 and feed tribal knowledge back into the recommendation loop.
 
-> Built for the Albertsons / RCG engagement on
-> `https://8259552655944148.8.gcp.databricks.com`.
+https://github.com/user-attachments/assets/9e1ec1a2-d56e-454f-92d5-1a5a334daf72
 
 ## Problem
 
